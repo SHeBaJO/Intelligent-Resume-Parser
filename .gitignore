@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+*.log
+
+# Local/generated data that may contain candidate or resume details.
+candidates_history.db
+outputs/
+vector_db/
+resumes/
+job_descriptions/
+
+# Generated model artifacts.
+models/
